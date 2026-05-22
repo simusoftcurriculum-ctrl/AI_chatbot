@@ -1,0 +1,8 @@
+requests
+chromadb
+Pillow
+opencv-python
+SpeechRecognition
+pyttsx3
+pyaudio
+gunicorn
